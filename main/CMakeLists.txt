@@ -1,0 +1,29 @@
+idf_component_register(
+    SRCS "main.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        freertos
+        esp_system
+        nvs_flash
+        esp_wifi
+        esp_event
+        esp_netif
+        esp_http_client
+        driver
+        app
+        sensor
+        actuator
+        storage
+        network
+        ble
+        input
+        display
+        timekeeper
+        protocol
+        onewire
+        ds18b20
+        ph_adc
+        ds3231
+        at24c32
+        st7789
+)

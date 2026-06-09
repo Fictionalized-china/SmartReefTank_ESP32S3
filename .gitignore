@@ -1,0 +1,30 @@
+# SmartReefTank ESP32-S3 V1.0 .gitignore
+
+# ESP-IDF 构建输出
+build/
+sdkconfig
+sdkconfig.old
+*.elf
+*.map
+*.bin
+*.hex
+
+# 依赖
+managed_components/
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+
+# WorkBuddy 记忆
+.workbuddy/memory/
+.wrangler/

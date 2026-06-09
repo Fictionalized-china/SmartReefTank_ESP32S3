@@ -1,0 +1,18 @@
+# SmartReefTank ESP32-S3 V1.0 Partition Table
+# Flash: 16MB (ESP32-S3 N16R8)
+# Note: App partitions must be aligned to 0x10000 (64KB), offsets adjusted accordingly
+# Name,   Type, SubType,  Offset,   Size,       Flags
+nvs,      data, nvs,      0x9000,   0x24000,
+# 144K NVS (padded for 64KB alignment)
+otadata,  data, ota,      0x2D000,  0x2000,
+# 8K OTA data
+phy_init, data, phy,      0x2F000,  0x1000,
+# 4K PHY init data
+factory,  app,  factory,  0x30000,  0x200000,
+# 2M Factory app (aligned to 64KB)
+ota_0,    app,  ota_0,    0x230000, 0x300000,
+# 3M OTA slot 0
+ota_1,    app,  ota_1,    0x530000, 0x300000,
+# 3M OTA slot 1
+storage,  data, fat,      0x830000, 0x7D0000,
+# ~7.8M FATFS (remaining, fills to 16MB)
